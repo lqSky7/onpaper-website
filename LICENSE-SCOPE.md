@@ -1,0 +1,9 @@
+# License scope
+
+The [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) applies only to original project work for which lqSky7 holds copyright or has permission to relicense. This is a source-available license, not an OSI-approved open-source license.
+
+Third-party code, dependencies, assets, data, and contributions not owned or authorized for relicensing by lqSky7 are excluded from this new grant; their separate notices and existing rights or terms (if any) remain unchanged. Nothing here purports to relicense material for which lqSky7 lacks permission.
+
+Earlier MIT permissions recorded in the project's README or package metadata remain in force for the copies already distributed under those terms. This is not a new MIT grant for later original work.
+
+This project builds on the [JCodesMore ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template). The upstream template is MIT-licensed and its [original license notice](licenses/upstream-ai-website-cloner-template.txt) is preserved; the MITNC grant does not apply to the upstream template code. The package metadata points to this document because distinct portions have different licenses.
